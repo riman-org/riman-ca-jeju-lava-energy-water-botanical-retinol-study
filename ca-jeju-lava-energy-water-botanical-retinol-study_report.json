@@ -864,5 +864,9 @@
       ],
       "conclusion": "Cette étude démontre que, bien que les attributs physiques de l'Eau d'Énergie de Lave de Jeju de RIMAN Skincare, spécifiquement sa texture et son absorption, soient très adaptés au climat rude du Canada, le récit marketing actuel souffre de déficits graves de crédibilité. Le rejet écrasant de l'affirmation d''énergie volcanique' lorsqu'il est juxtaposé aux listes INCI standard ('Sea Water') met en évidence une base de consommateurs sophistiquée qui exige une transparence scientifique plutôt qu'un mysticisme géologique. Avec un Score Net Promoteur de -44,5, une action corrective immédiate est requise. En déplaçant le focus vers des bienfaits minéraux vérifiables (Zinc, Silice) et en soulignant la conformité Santé Canada, RIMAN peut convertir les utilisateurs sceptiques de rétinol qui recherchent activement des alternatives zéro irritation. Le succès sur ce marché dépend entièrement de combler l'écart entre la satisfaction sensorielle et la confiance intellectuelle grâce à des preuves cliniques rigoureuses et localisées."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
